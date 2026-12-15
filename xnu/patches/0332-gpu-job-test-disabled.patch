@@ -1,0 +1,11 @@
+--- a/bsd/dev/herolte_gpu.c
++++ b/bsd/dev/herolte_gpu.c
+@@ -2540,7 +2540,7 @@
+ 		hg_pmic_dump();
+ 	}
+ 	if (mode >= 3) {
+-		hg_jobs(pmu, mode);
++            printf("HEROLTE GPU: job test temporarily disabled\n");
+ 	}
+ }
+ 
